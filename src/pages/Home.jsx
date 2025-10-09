@@ -1,6 +1,7 @@
 import React from "react";
 import heroImg from "../assets/images/hero-bg.jpg";
 import PageWrapper from "../components/PageWrapper";
+import { Link } from "react-router-dom";
 
 const Home = () => {
   return (
@@ -19,12 +20,12 @@ const Home = () => {
             Problem solver and developer with a love for clean design and
             scalable code.
           </p>
-          <a
-            href="/about"
+          <Link
+            to="/about"
             className="px-6 py-3 bg-teal-500 rounded-full shadow-md hover:bg-teal-600 transition"
           >
             About Me
-          </a>
+          </Link>
         </div>
       </section>
     </PageWrapper>
