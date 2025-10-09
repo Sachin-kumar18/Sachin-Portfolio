@@ -10,6 +10,7 @@ const variants = {
 export default function PageWrapper({ children }) {
   return (
     <motion.div
+      key={Math.random()}
       variants={variants}
       initial="hidden"
       animate="enter"
