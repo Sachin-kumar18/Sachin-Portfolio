@@ -47,7 +47,7 @@ const Header = () => {
             Projects
           </NavLink>
           <NavLink to="/contact" className={getNavLinkClass}>
-            Contacts
+            Contact
           </NavLink>
         </nav>
 
