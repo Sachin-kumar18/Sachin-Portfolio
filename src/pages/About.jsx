@@ -51,8 +51,8 @@ const About = () => {
                   <ul className="space-y-4 sm:space-y-5 text-sm sm:text-base md:text-lg text-gray-700">
                     <li>
                       <FaAngleRight className="inline text-teal-500 mr-2" />
-                      <strong>Website:</strong>
-                      <span className="ml-2 break-all">www.example.com</span>
+                      <strong>GitHgub:</strong>
+                      <span className="ml-2 break-all">https://github.com/Sachin-kumar18</span>
                     </li>
                     <li>
                       <FaAngleRight className="inline text-teal-500 mr-2" />
